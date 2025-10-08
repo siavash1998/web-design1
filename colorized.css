@@ -1,0 +1,55 @@
+
+/* about Body tag */
+body {
+    background-color: whitesmoke
+}
+
+/* menu */
+.menu{
+    display: flex;
+    justify-content: space-around;
+    height: 50px;
+    background-color: black;
+}
+.menu .right-menu{
+
+}
+
+.menu .left-menu{
+    display: flex;
+    padding: 15px;
+
+}
+
+
+
+
+/* content */
+div h2 {
+    color: greenyellow;
+    background-color: purple;
+    display: inline;
+}
+
+.content div h3 {
+    border-style: double;
+    display: inline;
+    border-color: gray;
+}
+
+.content div {
+    margin-top: 30px;
+    
+}
+
+section img{
+    margin-left: 10px;
+    margin: 20px 7px;
+    margin: 12px 4px 13px;
+}
+
+
+/* footer */
+.footer ul {
+    color: brown;
+}
